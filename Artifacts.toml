@@ -1,174 +1,27 @@
 [[OpenEXR]]
 arch = "aarch64"
-git-tree-sha1 = "9be4b04f650364f4406975a9485e8c8d5130dd35"
+git-tree-sha1 = "2cd5e963b540b48bfc4e7f29cd06cc8f102f5184"
 os = "macos"
 
     [[OpenEXR.download]]
-    sha256 = "04d539dfa61bcb1828ecb4ceab33c640fd4b926cc010c0f67e264ee27fb9d8af"
-    url = "https://github.com/JuliaBinaryWrappers/OpenEXR_jll.jl/releases/download/OpenEXR-v3.5.5+0/OpenEXR.v3.5.5.aarch64-apple-darwin.tar.gz"
+    sha256 = "8e7d89a0f74c2afb5571f7e626c3030495584405d7e0c9ba09127b352f70cf9c"
+    url = "https://github.com/nsiccha/OpenEXR_jll.jl/releases/download/dogfood-OpenEXR-v3.5.6/OpenEXR.v3.5.6.aarch64-apple-darwin.tar.gz"
 [[OpenEXR]]
-arch = "aarch64"
+arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "00b9b4f9cab49a014b3a9690416e4179fafb9484"
+git-tree-sha1 = "01eba13e7d2099c45f0afd468bcf4dc0b237c025"
 libc = "glibc"
 os = "linux"
 
     [[OpenEXR.download]]
-    sha256 = "01e3029f152316e60282433e7460e25bb9c2749805a23b42e52f9e48625daa07"
-    url = "https://github.com/JuliaBinaryWrappers/OpenEXR_jll.jl/releases/download/OpenEXR-v3.5.5+0/OpenEXR.v3.5.5.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "93cefa1e79b0fc77e13ebbfff9e01094f7924502e2dd0591b3d63538e8afc91f"
+    url = "https://github.com/nsiccha/OpenEXR_jll.jl/releases/download/dogfood-OpenEXR-v3.5.6/OpenEXR.v3.5.6.x86_64-linux-gnu-cxx11.tar.gz"
 [[OpenEXR]]
-arch = "aarch64"
+arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2fda129527d30b6eb28640399a3bed90ec17e314"
-libc = "musl"
-os = "linux"
-
-    [[OpenEXR.download]]
-    sha256 = "2c0f87b8579fc9261899cc5cd0cf954de99b878a74c8191e1a0913e1f1e70cfb"
-    url = "https://github.com/JuliaBinaryWrappers/OpenEXR_jll.jl/releases/download/OpenEXR-v3.5.5+0/OpenEXR.v3.5.5.aarch64-linux-musl-cxx11.tar.gz"
-[[OpenEXR]]
-arch = "aarch64"
-git-tree-sha1 = "85d46575785b93437880ba2163ef58c9cee4292b"
-os = "freebsd"
-
-    [[OpenEXR.download]]
-    sha256 = "96a5d574332db07541f4f50c6dd15a3ab739171c89811c6c6e2385c5f7ddd8ff"
-    url = "https://github.com/JuliaBinaryWrappers/OpenEXR_jll.jl/releases/download/OpenEXR-v3.5.5+0/OpenEXR.v3.5.5.aarch64-unknown-freebsd.tar.gz"
-[[OpenEXR]]
-arch = "armv6l"
-call_abi = "eabihf"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "a281e38e17ff847b5e64b263b1aab6b179f31182"
-libc = "glibc"
-os = "linux"
-
-    [[OpenEXR.download]]
-    sha256 = "c84e3b331029687c11428ecdaa7a031f0c0c69b9e3ff2cac72101efe74fa6fcd"
-    url = "https://github.com/JuliaBinaryWrappers/OpenEXR_jll.jl/releases/download/OpenEXR-v3.5.5+0/OpenEXR.v3.5.5.armv6l-linux-gnueabihf-cxx11.tar.gz"
-[[OpenEXR]]
-arch = "armv6l"
-call_abi = "eabihf"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "ffb1d11332ecc3a52242d04f9ee3b06c23ec5c37"
-libc = "musl"
-os = "linux"
-
-    [[OpenEXR.download]]
-    sha256 = "4b05294d6b1b2a910bb8c9b59b5550df3685a0e5b7b743b48d2203ca18092eda"
-    url = "https://github.com/JuliaBinaryWrappers/OpenEXR_jll.jl/releases/download/OpenEXR-v3.5.5+0/OpenEXR.v3.5.5.armv6l-linux-musleabihf-cxx11.tar.gz"
-[[OpenEXR]]
-arch = "armv7l"
-call_abi = "eabihf"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "eb810363cccc3cdc340dd74d81a9deba2d6a67cb"
-libc = "glibc"
-os = "linux"
-
-    [[OpenEXR.download]]
-    sha256 = "5981a34cef1c4e2bb4216bdff82f8589bb44d80c5a951c83a90afd2db4e95829"
-    url = "https://github.com/JuliaBinaryWrappers/OpenEXR_jll.jl/releases/download/OpenEXR-v3.5.5+0/OpenEXR.v3.5.5.armv7l-linux-gnueabihf-cxx11.tar.gz"
-[[OpenEXR]]
-arch = "armv7l"
-call_abi = "eabihf"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "d83d106264fdb58acbb9f10abaa538509dbc2552"
-libc = "musl"
-os = "linux"
-
-    [[OpenEXR.download]]
-    sha256 = "2c70ec3fe4a645605f26eac2dcdfd7edeeccb9ee283bd84a047a20bc098f3282"
-    url = "https://github.com/JuliaBinaryWrappers/OpenEXR_jll.jl/releases/download/OpenEXR-v3.5.5+0/OpenEXR.v3.5.5.armv7l-linux-musleabihf-cxx11.tar.gz"
-[[OpenEXR]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "5dca1cdca043ca5ca99387f2a8cdbddde490e92d"
-libc = "glibc"
-os = "linux"
-
-    [[OpenEXR.download]]
-    sha256 = "d32f5565fbb9222dd4471bb14150f43ef31beb348d1d7724ff6d4cfd21ab888c"
-    url = "https://github.com/JuliaBinaryWrappers/OpenEXR_jll.jl/releases/download/OpenEXR-v3.5.5+0/OpenEXR.v3.5.5.i686-linux-gnu-cxx11.tar.gz"
-[[OpenEXR]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "5077e7d265b92f4f41880019416d59adfb4d6d58"
-libc = "musl"
-os = "linux"
-
-    [[OpenEXR.download]]
-    sha256 = "0206f8b3269672fc8f32de6afd9c94da83e112a483a3a918392e21608fc07314"
-    url = "https://github.com/JuliaBinaryWrappers/OpenEXR_jll.jl/releases/download/OpenEXR-v3.5.5+0/OpenEXR.v3.5.5.i686-linux-musl-cxx11.tar.gz"
-[[OpenEXR]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "6cc870d9a7d6328b46125052f1263fcb3fe5c852"
+git-tree-sha1 = "93e0cf4d4831421c9353d14233d0bc0ec60e9647"
 os = "windows"
 
     [[OpenEXR.download]]
-    sha256 = "eb11b9cc77f686bfa5c2c8db5fe5e15ab8a0c8bf548f4e87da3d626aed12dcf6"
-    url = "https://github.com/JuliaBinaryWrappers/OpenEXR_jll.jl/releases/download/OpenEXR-v3.5.5+0/OpenEXR.v3.5.5.i686-w64-mingw32-cxx11.tar.gz"
-[[OpenEXR]]
-arch = "powerpc64le"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "810370960f7bd8aae62c3d7c8f7bcdadb3cab3cb"
-libc = "glibc"
-os = "linux"
-
-    [[OpenEXR.download]]
-    sha256 = "6dbeb9ba46ac7529bdd45e0b40c51e3eef7473567352acfaeca9dad1bf839201"
-    url = "https://github.com/JuliaBinaryWrappers/OpenEXR_jll.jl/releases/download/OpenEXR-v3.5.5+0/OpenEXR.v3.5.5.powerpc64le-linux-gnu-cxx11.tar.gz"
-[[OpenEXR]]
-arch = "riscv64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "2f82150835474332fd8f70a2d0e48b23d904cd4a"
-libc = "glibc"
-os = "linux"
-
-    [[OpenEXR.download]]
-    sha256 = "9e7cbcad5f36e5ac165e26694e81292dde5d0212903b9085043fe4a37ac682b0"
-    url = "https://github.com/JuliaBinaryWrappers/OpenEXR_jll.jl/releases/download/OpenEXR-v3.5.5+0/OpenEXR.v3.5.5.riscv64-linux-gnu-cxx11.tar.gz"
-[[OpenEXR]]
-arch = "x86_64"
-git-tree-sha1 = "29da2e482fc99f52ac19325b1aeead50f799e792"
-os = "macos"
-
-    [[OpenEXR.download]]
-    sha256 = "1b782d528d9305fe1533e791ddf6bacf4d6f8762ef4bb0e5d2ca7615e055a5cb"
-    url = "https://github.com/JuliaBinaryWrappers/OpenEXR_jll.jl/releases/download/OpenEXR-v3.5.5+0/OpenEXR.v3.5.5.x86_64-apple-darwin.tar.gz"
-[[OpenEXR]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "f1c1cdcc568e4ac3911f568643f96bf285daed7b"
-libc = "glibc"
-os = "linux"
-
-    [[OpenEXR.download]]
-    sha256 = "ba9d5caccc31aae05a2b03a74797d87f5c0a60340b105f672df34313e91b84e5"
-    url = "https://github.com/JuliaBinaryWrappers/OpenEXR_jll.jl/releases/download/OpenEXR-v3.5.5+0/OpenEXR.v3.5.5.x86_64-linux-gnu-cxx11.tar.gz"
-[[OpenEXR]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "648f3a70af5138f1dd10aa2992fb14ded41ed667"
-libc = "musl"
-os = "linux"
-
-    [[OpenEXR.download]]
-    sha256 = "43038f2cc3e017afe96b7874ad91f539bc1501c154738c58dc7dd67362caf55c"
-    url = "https://github.com/JuliaBinaryWrappers/OpenEXR_jll.jl/releases/download/OpenEXR-v3.5.5+0/OpenEXR.v3.5.5.x86_64-linux-musl-cxx11.tar.gz"
-[[OpenEXR]]
-arch = "x86_64"
-git-tree-sha1 = "84f2dea50b119b580d49f0d92f48d05d423a3c10"
-os = "freebsd"
-
-    [[OpenEXR.download]]
-    sha256 = "8446d62939a21b6d674b5a66a6045cf3cd70fb0c4ffd249d7ef4190884160c30"
-    url = "https://github.com/JuliaBinaryWrappers/OpenEXR_jll.jl/releases/download/OpenEXR-v3.5.5+0/OpenEXR.v3.5.5.x86_64-unknown-freebsd.tar.gz"
-[[OpenEXR]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "8284d3d14ee745bb615b27f9e963f4804d6b1991"
-os = "windows"
-
-    [[OpenEXR.download]]
-    sha256 = "9f4c73e0ba205c830216f2f886c05b31c7af4beb24173dbbf4eee3d65b810c2c"
-    url = "https://github.com/JuliaBinaryWrappers/OpenEXR_jll.jl/releases/download/OpenEXR-v3.5.5+0/OpenEXR.v3.5.5.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "7d699a81f1dfc6fb8780129eb617dd271661d7c2fe2f1d36c30981897db12908"
+    url = "https://github.com/nsiccha/OpenEXR_jll.jl/releases/download/dogfood-OpenEXR-v3.5.6/OpenEXR.v3.5.6.x86_64-w64-mingw32-cxx11.tar.gz"
